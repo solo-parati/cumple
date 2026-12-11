@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Feliz cumpleaños, Lucila</title>
+<link href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@600;800&family=Nunito:wght@500;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<main class="stage">
+  <h1>🎂 ¡Feliz cumpleaños! 🎂</h1>
+  <p class="sub">Toca el regalo, hay algo para ti</p>
+  <button class="gift" id="gift" aria-label="Abrir el regalo">
+    <svg viewBox="0 0 120 120" aria-hidden="true">
+      <ellipse cx="60" cy="108" rx="40" ry="7" fill="#f2a6c7" opacity=".5"/>
+      <rect x="22" y="52" width="76" height="54" rx="8" fill="#ff9cc4"/>
+      <rect x="55" y="52" width="10" height="54" fill="#fff0f6"/>
+      <rect x="16" y="38" width="88" height="22" rx="8" fill="#f06fa4"/>
+      <rect x="55" y="38" width="10" height="22" fill="#fff0f6"/>
+      <path d="M60 38C44 14 22 26 38 38ZM60 38C76 14 98 26 82 38Z" fill="#ff9cc4" stroke="#f06fa4" stroke-width="3" stroke-linejoin="round"/>
+      <circle cx="60" cy="38" r="6" fill="#fff0f6"/>
+    </svg>
+    <span>Ábreme</span>
+  </button>
+</main>
+
+<div class="overlay" id="ov" role="dialog" aria-modal="true" aria-label="Tu carta">
+  <article class="letter">
+    <button class="x" id="close" aria-label="Cerrar">×</button>
+    <div class="slides" id="slides">
+    <section class="slide">
+    <h2>Para ti, Lucila 💛</h2>
+    <svg class="cake" viewBox="0 0 150 140" aria-hidden="true">
+      <g class="flame"><ellipse cx="55" cy="22" rx="4" ry="7" fill="#ffc94d"/><ellipse cx="75" cy="18" rx="4" ry="7" fill="#ffc94d"/><ellipse cx="95" cy="22" rx="4" ry="7" fill="#ffc94d"/></g>
+      <rect x="53" y="30" width="4" height="22" rx="2" fill="#9ad7ff"/><rect x="73" y="26" width="4" height="26" rx="2" fill="#ff9cc4"/><rect x="93" y="30" width="4" height="22" rx="2" fill="#b7f0c0"/>
+      <rect x="40" y="50" width="70" height="26" rx="9" fill="#ffe3ef" stroke="#f06fa4" stroke-width="2.5"/>
+      <rect x="26" y="74" width="98" height="28" rx="9" fill="#ffc2da" stroke="#f06fa4" stroke-width="2.5"/>
+      <rect x="12" y="100" width="126" height="30" rx="10" fill="#ff9cc4" stroke="#f06fa4" stroke-width="2.5"/>
+      <path d="M75 118c-9-7-14-11-14-16a7 7 0 0 1 14-2 7 7 0 0 1 14 2c0 5-5 9-14 16Z" fill="#e0457f"/>
+    </svg>
+    <p>Hoy es tu día y no quise dejarlo pasar sin decirte algo.</p>
+    <p>Aunque ahora estemos lejos y hablemos menos, sigo acordándome de ti con mucho cariño. Pienso en lo bien que me hacía compartir esos ratos cuando íbamos a comprar pan, y me alegra haberte tenido cerca.</p>
+    <p>Ojalá este año te traiga cosas lindas: alegrías, calma y todo lo que tienes ganas de lograr. Mereces que te celebren.</p>
+    <p>Solo quería que supieras que alguien se acuerda de ti y te desea lo mejor.</p>
+    <p class="end">Que tengas un día tan hermoso como tú 🌷</p>
+    <p class="swipe">Desliza para ver más ➜</p>
+    </section>
+    <section class="slide">
+      <div class="big" aria-hidden="true">🥖💛</div>
+      <h2>Una cosa más</h2>
+      <p>Me gustaba cómo hacías que el día pasara más ligero. Reír contigo, conversar sin apuro, caminar a comprar pan… son cosas pequeñas que guardo con mucho cariño. Fue bonito compartir tiempo contigo. Ojalá la vida te rodee de personas que te hagan sentir lo mismo.</p>
+    </section>
+    </div>
+    <div class="dots" id="dots">
+      <button class="dot on" aria-label="Tarjeta 1"></button>
+      <button class="dot" aria-label="Tarjeta 2"></button>
+    </div>
+  </article>
+</div>
+<canvas id="cv" aria-hidden="true"></canvas>
+
+<script src="js/script.js"></script>
+</body>
+</html>
